@@ -44,3 +44,4 @@ dist/
 
 # AWS deployment package
 lambda_deployment.zip
+lambda_package/
